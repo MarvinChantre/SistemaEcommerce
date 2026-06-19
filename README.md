@@ -28,9 +28,10 @@ usecaseDiagram
     Administrador --> UC2
     Administrador --> UC3
     Administrador --> UC6
-
-    
-    classDiagram
+```
+## 4. Diagrama de Classes   
+```mermaid
+classDiagram
     class Usuario {
         <<abstract>>
         -String nome
@@ -81,3 +82,4 @@ usecaseDiagram
     Cliente "1" *-- "1" Carrinho : Composição
     Carrinho "1" o-- "*" Produto : Agregação
     Cliente "1" --> "*" Pedido : Associação
+```
